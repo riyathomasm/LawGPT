@@ -1,0 +1,132 @@
+.about-container {
+  min-height: 100vh;
+  padding: 2rem 1rem;
+  font-family: "Saira", sans-serif;
+  background-color: #e5dcc5; /* Beige background */
+}
+
+.about-wrapper {
+  max-width: 64rem;
+  margin: 0 auto;
+}
+
+.about-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #6b5b57; /* Sage Brown */
+}
+
+/* Intro Section */
+.about-intro {
+  background-color: rgba(229, 220, 197, 0.5);
+  border: 1px solid #d3cbb5;
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 3rem;
+}
+
+.about-intro p {
+  font-size: 1.125rem;
+  color: #6b5b57;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+/* Grid Layout */
+.about-grid {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 768px) {
+  .about-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Cards */
+.about-card {
+  background-color: rgba(229, 220, 197, 0.5);
+  border: 1px solid #d3cbb5;
+  border-radius: 12px;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.about-icon {
+  background-color: #6b5b57;
+  width: 4rem;
+  height: 4rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1rem;
+}
+
+.about-icon svg {
+  color: #e5dcc5; /* Beige icon */
+}
+
+.about-card h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #6b5b57;
+  margin-bottom: 0.75rem;
+}
+
+.about-card p {
+  color: #6b5b57;
+}
+
+/* Why Choose Us Section */
+.why-container {
+  background-color: rgba(229, 220, 197, 0.5);
+  border: 1px solid #d3cbb5;
+  border-radius: 12px;
+  padding: 2rem;
+}
+
+.why-container h2 {
+  font-size: 1.75rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+  color: #6b5b57;
+  text-align: center;
+}
+
+.why-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .why-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.why-item {
+  text-align: center;
+}
+
+.why-item svg {
+  color: #6b5b57;
+  width: 3rem;
+  height: 3rem;
+  margin: 0 auto 0.75rem;
+}
+
+.why-item h4 {
+  font-weight: 600;
+  color: #6b5b57;
+  margin-bottom: 0.5rem;
+}
+
+.why-item p {
+  font-size: 0.875rem;
+  color: #6b5b57;
+}

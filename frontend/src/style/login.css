@@ -1,0 +1,167 @@
+/* --- Basic CSS for Login Form --- */
+
+.app-container {
+  font-family: sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: #E5DCC5; /* Beige */
+}
+
+.form-container {
+  background: rgba(249, 245, 235, 0.8); /* Off-White with opacity */
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  border: 1px solid #6B5B57; /* Sage Brown */
+  box-sizing: border-box;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #6B5B57; /* Sage Brown */
+  font-size: 28px;
+  margin-top: 0;
+}
+
+.header-form, .modal-title {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #6B5B57; /* Sage Brown */
+  font-size: 28px;
+  margin-top: 0;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.name-fields {
+  display: flex;
+  gap: 15px;
+}
+
+.label {
+  display: block;
+  margin-bottom: 8px;
+  color: #4D5C45; /* Dark Moss Green */
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.input-wrapper {
+  position: relative;
+}
+
+.input {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid #6B5B57; /* Sage Brown */
+  background: #F9F5EB; /* Off-White */
+  font-size: 16px;
+  box-sizing: border-box;
+  color: #333333; /* Soft Black */
+}
+
+.input.with-icon {
+  padding-left: 35px;
+}
+
+.input.with-eye-icon {
+  padding-right: 40px;
+}
+
+.icon {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #C67156; /* Terracotta */
+  /* Ensure icon is not clickable */
+  pointer-events: none;
+}
+
+.eye-icon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #C67156; /* Terracotta */
+  padding: 0;
+}
+
+.button {
+  width: 100%;
+  padding: 12px;
+  background: #6B5B57; /* Sage Brown */
+  color: #F9F5EB; /* Off-White */
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.button:disabled {
+  background: #4D5C45; /* Dark Moss Green */
+  cursor: not-allowed;
+}
+
+.button.btn-logout {
+    background: #C67156; /* Terracotta */
+}
+
+.error-box {
+  background: #f8e4dd; /* Light Terracotta */
+  color: #a94442;
+  border: 1px solid #C67156; /* Terracotta */
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.toggle-text {
+  margin-top: 25px;
+  text-align: center;
+  color: #4D5C45; /* Dark Moss Green */
+  font-size: 14px;
+}
+
+.welcome-text {
+  text-align: center;
+  color: #333333; /* Soft Black */
+  margin-bottom: 20px;
+}
+
+.toggle-button {
+  background: none;
+  border: none;
+  color: #6B5B57; /* Sage Brown */
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0;
+  font-size: 14px;
+}
+
+.user-info {
+  background: #F9F5EB; /* Off-White */
+  border: 1px solid #E5DCC5; /* Beige */
+  border-radius: 8px;
+  padding: 15px;
+  color: #6B5B57; /* Sage Brown */
+  line-height: 1.6;
+  margin-bottom: 20px;
+}

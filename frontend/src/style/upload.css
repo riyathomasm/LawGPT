@@ -1,0 +1,132 @@
+/* src/style/upload.css */
+
+.upload-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: "Inter", sans-serif;
+  background-color: #E5DCC5; /* Beige base */
+  color: #6B5B57; /* Sage Brown */
+  border-radius: 1rem;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+.upload-page h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  text-align: center;
+  color: #5A4C48; /* Darker Sage Brown */
+  letter-spacing: 1px;
+}
+
+.upload-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.upload-box {
+  background: linear-gradient(145deg, #F4EFE6, #E5DCC5);
+  border: 2px dashed #B8AFA5;
+  border-radius: 1rem;
+  padding: 2rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.25s ease-in-out;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.upload-box:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(107, 91, 87, 0.2);
+  background: linear-gradient(145deg, #E5DCC5, #F4EFE6);
+}
+
+.upload-box.active {
+  border-color: #A6846D;
+  background: linear-gradient(145deg, #F4EFE6, #EADDCB);
+}
+
+.upload-box svg {
+  margin-bottom: 1rem;
+  color: #A6846D;
+}
+
+.upload-box p {
+  font-size: 1rem;
+  color: #6B5B57;
+}
+
+.link-btn {
+  background: none;
+  border: none;
+  color: #A6846D;
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: underline;
+  transition: color 0.2s ease-in-out;
+}
+
+.link-btn:hover {
+  color: #8C6D5A;
+}
+
+.analysis-box {
+  background: #FAF8F4;
+  border: 1px solid #D8CFC3;
+  border-radius: 1rem;
+  padding: 2rem;
+  min-height: 200px;
+  box-shadow: 0 2px 8px rgba(107, 91, 87, 0.08);
+  font-size: 0.95rem;
+  color: #5A4C48;
+  white-space: pre-wrap;
+}
+
+.file-list {
+  margin-top: 2rem;
+  list-style: none;
+  padding: 0;
+}
+
+.file-list li {
+  background: #F4EFE6;
+  border: 1px solid #D8CFC3;
+  border-radius: 0.5rem;
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background 0.2s ease-in-out;
+}
+
+.file-list li:hover {
+  background: #EADDCB;
+}
+
+.file-list button {
+  background: #C97B63; /* Warm clay */
+  border: none;
+  color: #fff;
+  font-size: 0.85rem;
+  padding: 0.3rem 0.6rem;
+  border-radius: 0.3rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.file-list button:hover {
+  background: #A85E49;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .upload-grid {
+    grid-template-columns: 1fr;
+  }
+}
